@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    font-size: 1rem;
+    display: flex;
+    background: #fff;
+    
+}
+
+header{
+    width: 100%;
+    padding: .7rem 1rem;
+    background-image: linear-gradient(to right, rgb(0, 102, 255), rgb(230, 104, 125), rgb(66, 182, 236));
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.nav_container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.nav_container nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: #fff;
+    font-family: poppins;
+    letter-spacing: .3rem;
+    cursor: default;
+    font-size: 1.6rem;
+}
+
+.btn_sign_up{
+    padding: .8rem 1.7rem;
+    border-radius: .5rem;
+    border: 0;
+    color: #fff;
+     background-image: linear-gradient(to right, rgb(255, 0, 21), rgb(248, 104, 128));
+     font-weight: bold;
+     cursor: pointer;
+}
+
+.hero_section{
+    padding-top: 5rem;
+    width: 100%;
+}
+
+.content__container{
+    width: 1200px;
+    margin: 0 auto;
+    /* background-color: orange; */
+    font-family: poppins;
+}
+
+.header__1{
+    margin-bottom: .5rem;
+}
+
+.content__container p{
+    margin-bottom: 1.5rem;
+}
+
+.image__card__box{
+    /* background-color: orange; */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px 1fr));
+    place-content: center;
+}
+
+
+
+@media (max-width: 768px) {
+    .content__container{
+    width: 90%;
+    margin-inline: auto;
+    /* background-color: orange; */
+    font-family: poppins;
+}
+
+.btn_sign_up{
+    padding: .5rem .7rem;
+    border-radius: .2rem;
+}
+
+.content__container p{
+    margin-bottom: 1.5rem;
+    font-size: .9rem;
+}
+
+}
